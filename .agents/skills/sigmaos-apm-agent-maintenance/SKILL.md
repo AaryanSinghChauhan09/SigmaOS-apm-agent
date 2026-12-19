@@ -1,6 +1,6 @@
 ---
 name: sigmaos-apm-agent-maintenance
-description: Maintain SigmaOS-apm-agent (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-apm-agent (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-apm-agent Maintenance & Parity Skill

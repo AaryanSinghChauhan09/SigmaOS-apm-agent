@@ -1,6 +1,6 @@
 # SigmaOS-apm-agent Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+Lifecycle state machine (idle -> running -> stopped) with fail-fast transitions
 
 ## Component contract
 

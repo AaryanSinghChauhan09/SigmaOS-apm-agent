@@ -273,6 +273,26 @@ impl Agent {
     }
 }
 
+/// Backwards-compatible component handle (kept for existing callers/tests).
+#[derive(Debug, Default)]
+pub struct Component {
+    name: &'static str,
+}
+
+impl Component {
+    /// Create the component handle.
+    pub fn new() -> Self {
+        Self {
+            name: "SigmaOS Component",
+        }
+    }
+
+    /// Component name.
+    pub fn name(&self) -> &'static str {
+        self.name
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -333,25 +353,5 @@ mod tests {
         assert_eq!(b.status("db"), Some(ServiceState::Idle));
         assert_eq!(b.len(), 2);
         let _ = std::fs::remove_dir_all(&dir);
-    }
-}
-
-/// Backwards-compatible component handle (kept for existing callers/tests).
-#[derive(Debug, Default)]
-pub struct Component {
-    name: &'static str,
-}
-
-impl Component {
-    /// Create the component handle.
-    pub fn new() -> Self {
-        Self {
-            name: "SigmaOS Component",
-        }
-    }
-
-    /// Component name.
-    pub fn name(&self) -> &'static str {
-        self.name
     }
 }

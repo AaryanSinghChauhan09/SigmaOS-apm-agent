@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [apm-agent_Wiki](apm-agent_Wiki.md) — SigmaOS-apm-agent Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-apm-agent — Development Plan
 
 ## Fleet
 

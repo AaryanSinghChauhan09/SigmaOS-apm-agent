@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! SigmaOS-apm-agent — supervised service lifecycle agent.
 //!
 //! Commands:
